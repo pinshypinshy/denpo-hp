@@ -18,14 +18,14 @@ export default function SectionIntro({
   return (
     <div className={`max-w-3xl ${className}`.trim()}>
       <p
-        className={`mb-4 text-xs font-semibold uppercase tracking-[0.28em] ${
+        className={`mb-4 text-sm font-medium ${
           inverse ? "text-honey-soft" : "text-bark"
         }`}
       >
         {eyebrow}
       </p>
       <h2
-        className={`text-4xl font-semibold leading-tight sm:text-5xl ${
+        className={`font-serif text-2xl font-normal leading-snug sm:text-4xl ${
           inverse ? "text-white" : "text-ink"
         }`}
       >

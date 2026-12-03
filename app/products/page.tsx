@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function ProductsPage() {
   return (
     <>
-      <PageHeader eyebrow="Products" title="商品紹介">
+      <PageHeader image="/images/denpo-honey.jpg" eyebrow="Products" title="商品紹介">
         <p>
           キャンパスで採れた蜂蜜を、食の安全に配慮して丁寧に瓶詰めしています。
           当面はクラウドファンディングのリターンとして、ご支援いただいた方へお届けします。

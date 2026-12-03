@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function CorporatePage() {
   return (
     <>
-      <PageHeader eyebrow="Corporate Bee Project" title="企業養蜂">
+      <PageHeader image="/images/activity_hive_inspection_01.jpg" eyebrow="Corporate Bee Project" title="企業養蜂">
         <p>
           屋上や敷地の空きスペースに巣箱を。養蜂はすべて伝蜂が担い、
           採れたはちみつは貴社名を入れて、自由にお使いいただけます。

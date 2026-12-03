@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <>
-      <PageHeader eyebrow="School Bee Project" title="学校養蜂">
+      <PageHeader image="/images/activity_group_frames_01.jpg" eyebrow="School Bee Project" title="学校養蜂">
         <p>
           巣箱を置いて終わりにしない養蜂を。導入から日常管理、採蜜体験までを
           学校の先生方と一緒に設計します。

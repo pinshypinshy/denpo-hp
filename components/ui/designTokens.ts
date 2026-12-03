@@ -16,19 +16,12 @@ export const brandSection = "px-5 py-24 sm:px-8";
 /** セクション内のコンテナ幅 */
 export const brandContainer = "mx-auto max-w-7xl";
 
-/** 白背景セクションに置くカード（角丸16px） */
-export const brandCard = "rounded-[16px] border border-line bg-white shadow-card-flat";
+/** 一覧項目は控えめな罫線で区切る。 */
+export const brandCard = "border-t border-line bg-white";
+export const brandCardWarm = "border-t border-line bg-cream";
 
-/** 淡色セクションに置くカード（角丸16px・クリーム地グラデーション） */
-export const brandCardWarm =
-  "rounded-[16px] border border-line bg-linear-to-b from-cream to-cream-deep shadow-card";
+/** 詳細は影を使わず、背景の明暗でまとめる。 */
+export const brandPanel = "bg-white";
+export const brandPanelWarm = "bg-cream";
 
-/** 大きなコンテナ（角丸24px・白地） */
-export const brandPanel = "rounded-[24px] border border-line bg-white shadow-card";
-
-/** 大きなコンテナ（角丸24px・クリーム地グラデーション） */
-export const brandPanelWarm =
-  "rounded-[24px] border border-line bg-linear-to-b from-cream to-cream-deep shadow-card";
-
-/** 濃色帯（PageHeader / CorporateCases）の背景 */
-export const brandDarkSurface = "bg-linear-to-b from-brown to-ink";
+export const brandDarkSurface = "bg-brown-deep";
